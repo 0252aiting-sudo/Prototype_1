@@ -1,30 +1,24 @@
-# Prototype 1
+# Prototype 1 - Player Movement
 
-A Unity prototype built as part of the Unity Learn Junior Programmer pathway.
+A Unity 3D prototype focused on basic vehicle movement and camera controls.
 
-## About
-[One or two sentences on what happens in the game, e.g. "Drive a vehicle down the road and dodge obstacles."]
+## Features
+- Move the vehicle forward and backward.
+- Turn the vehicle using keyboard input.
+- Camera follows the player.
+- Switch between two cameras using the C key.
 
-## Controls
-| Key | Action |
-|-----|--------|
-| [e.g. Arrow keys] | [e.g. Move] |
-| [e.g. Space] | [e.g. Jump / Shoot] |
+## Technologies
+- Unity
+- C#
 
-## Requirements
-- Unity [version, e.g. 2022.3 LTS]
+## Project Structure
+- `Assets/Challenge 1/` - Challenge assets.
+- `Assets/Scripts/` - Player and camera scripts.
+- `Assets/Scenes/` - Unity scenes.
+- `Prototype1_project.zip` - Project archive.
+- `Packages/` - Unity packages.
+- `ProjectSettings/` - Unity project settings.
 
-## How to Run
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/0252aiting-sudo/Prototype_1.git
-   ```
-2. Open Unity Hub, click **Add**, and select the cloned folder.
-3. Open the scene in `Assets/Scenes` and press **Play**.
-
-## What I Learned
-- [e.g. Moving objects with scripts]
-- [e.g. Handling collisions]
-
-## Credits
-Based on the Unity Learn Junior Programmer curriculum.
+## Project Type
+Unity Game Development
